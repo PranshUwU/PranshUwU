@@ -11,9 +11,10 @@
 
 ## 👨‍💻 About Me
 
-- 📈 Exploring **deep reinforcement learning, time-series forecasting and portfolio optimization**
-- 🤖 Building **LLM / document-chat tools** and **federated-learning** experiments
-- 🌐 Shipping **full-stack apps** with TypeScript
+- 🎓 M.S. Industrial & Systems Engineering @ **Binghamton University**
+- 🛰️ Graduate research assistant at **ENSCO**, working on geospatial and real-time systems
+- 📈 Exploring **reinforcement learning, federated learning, computer vision and portfolio optimization**
+- 🌐 Building **full-stack apps** with React and TypeScript
 - 🌱 Currently learning: _<!-- edit: e.g. MLOps, FastAPI, Rust -->_
 - 💬 Ask me about: _<!-- edit: e.g. LSTMs, RL for trading, chatbots -->_
 
@@ -39,12 +40,15 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [📊 DRL Portfolio Optimization](https://github.com/PranshUwU/DRL-PO-Deep-Reinforcement-Learning-for-Portfolio-Optimization-) | Automated portfolio management with deep RL on S&P 500 stocks | Python, Jupyter |
-| [📈 Stock Price Prediction (LSTM)](https://github.com/PranshUwU/Stock-Price-Prediction-with-LSTM) | Forecasts stock prices with an LSTM network | Python, Jupyter |
-| [🤖 MINeD Chatbot](https://github.com/PranshUwU/MINeD_chatbot) | Chat with your documents across multiple file types | Python |
-| [🛡️ FL Anomaly Detection](https://github.com/PranshUwU/FL_anomaly_detection) | Anomaly detection with federated learning | Python, Jupyter |
-| [📝 Online Quiz Management System](https://github.com/PranshUwU/Online-Quiz-Management-System) | Quiz app with registration, login and SQLite storage | C++, SQLite |
-| [🌐 Portfolio](https://github.com/PranshUwU/PortfolioUwU) | Personal portfolio site | TypeScript |
+| [📊 DRL Portfolio Optimization](https://github.com/PranshUwU/DRL-PO-Deep-Reinforcement-Learning-for-Portfolio-Optimization-) | Deep RL (PPO / SAC / DQN) agents for multi-asset rebalancing in a custom Gym environment. A rigorous rebuild is in progress | Python, Stable-Baselines3 |
+| [🛡️ Federated Anomaly Detection (IIoT)](https://github.com/PranshUwU/FL_anomaly_detection) | Federated LSTM intrusion detection across distributed IIoT devices, published at ICMCTC 2025 | Python, PyTorch, TensorFlow |
+| [🌮 Español: AI Spanish Tutor](https://github.com/PranshUwU/Espaniol) | Full-stack tutor with AI chat, flashcards, pronunciation and translation | React, TypeScript, Express, Gemini |
+
+### 🔨 In the works
+- 🔬 PCB defect detection and SPC vision dashboard
+- 🏥 Multimodal Alzheimer's progression classifier
+- 🔒 Federated ICU readmission prediction
+- 🏭 RL / neural combinatorial optimization for warehouse routing
 
 ## 📊 GitHub Stats
 
