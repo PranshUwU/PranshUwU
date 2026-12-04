@@ -1,6 +1,8 @@
 # Pranshu Desai
 
-I study Industrial & Systems Engineering at Binghamton University and work on geospatial and real-time systems as a graduate research assistant at ENSCO. My projects explore how models behave under practical constraints, from trading costs to hospital bed capacity and satellite coverage.
+I build software in C++, Python and SQL. At ENSCO I work on real-time imagery processing and shared-memory communication. At Yudiz I built a Llama 3 workflow that turned unstructured text into validated JSON. I earned a B.Tech. in Computer Science and Engineering and expect to finish my M.S. in Industrial and Systems Engineering at Binghamton University in May 2027.
+
+I'm looking for backend and applied AI engineering roles after graduation. I like the part of engineering where a model or a fast algorithm has to produce an answer someone can actually use. Two examples are [Español](https://github.com/PranshUwU/Espaniol), a Spanish tutor with structured model responses, and [WardFlow](https://github.com/PranshUwU/wardflow), which reconstructs occupancy from timestamped events.
 
 ## Selected projects
 
