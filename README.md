@@ -75,3 +75,10 @@ Each project runs locally with Python. The examples below use synthetic data, an
 
 - [Federated Anomaly Detection](https://github.com/PranshUwU/FL_anomaly_detection) uses federated LSTMs to detect anomalies across industrial IoT devices. Published at ICMCTC 2025.
 - [DRL Portfolio Optimization](https://github.com/PranshUwU/DRL-PO-Deep-Reinforcement-Learning-for-Portfolio-Optimization-) explores multi-asset rebalancing with PPO, SAC, and DQN in a custom Gym environment.
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PranshUwU/PranshUwU/output/github-snake-dark.svg">
+  <img alt="A snake winding through Pranshu’s GitHub contribution calendar" src="https://raw.githubusercontent.com/PranshUwU/PranshUwU/output/github-snake.svg">
+</picture>
